@@ -26,7 +26,8 @@
     "We Accept Payment Methods",
     "Sultan: The Saviour",
     "View Details",
-    "Next Week Showing",
+    "Next Week Showing From Thursday, Dec 3, 2026",
+    "Bhaijaan Elo Re",
     "Upcoming Movies",
     "Our Gallery",
     "Let\u2019s connect"
@@ -61,6 +62,82 @@
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": []
+      }
+    ],
+    "Soy": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "5:30 pm",
+          "7:50 pm"
+        ]
+      }
+    ],
+    "Onnopata": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "11:30 am",
+          "4:35 pm"
+        ]
+      }
+    ],
+    "Resident Evil 2026": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "5:30 pm",
+          "7:40 pm"
+        ]
+      }
+    ],
+    "Spiderman brand new day": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "11:30 am",
+          "2:30 pm"
+        ]
+      }
+    ],
+    "Bonolota Express": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "6:50 pm"
+        ]
+      }
+    ],
+    "Abar Hotath Bristi": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "1:45 pm"
+        ]
       }
     ],
     "2D & 3D Archive": [
@@ -233,7 +310,17 @@
         "times": []
       }
     ],
-    "Next Week Showing": [
+    "Next Week Showing From Thursday, Dec 3, 2026": [
+      {
+        "theatre": "Shyamoli Cinema (Shyamoli Square)",
+        "url": "https://shyamolicinema.com/",
+        "low": 300,
+        "high": 400,
+        "tip": "Best budget central-west option (\u09f3300).",
+        "times": []
+      }
+    ],
+    "Bhaijaan Elo Re": [
       {
         "theatre": "Shyamoli Cinema (Shyamoli Square)",
         "url": "https://shyamolicinema.com/",
