@@ -2,18 +2,14 @@
   "known_movies": [
     "starcineplex.com",
     "Performing security verification",
-    "Movies",
-    "Soy",
-    "Onnopata",
-    "Resident Evil 2026",
-    "Spiderman brand new day",
-    "Bonolota Express",
-    "Abar Hotath Bristi",
-    "2D & 3D Archive",
-    "Company",
-    "We accept",
-    "Newsletter",
-    "\ud83c\udf9e Movies",
+    "Connection timed out Error code 522",
+    "Browser",
+    "Cloudflare",
+    "Host",
+    "What happened?",
+    "What can I do?",
+    "If you're a visitor of this website:",
+    "If you're the owner of this website:",
     "Feel the Roar of Cinema",
     "The Lion Cinemas Experience",
     "Dolby Atmos Sound",
@@ -54,7 +50,7 @@
         "times": []
       }
     ],
-    "Movies": [
+    "Connection timed out Error code 522": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -64,83 +60,7 @@
         "times": []
       }
     ],
-    "Soy": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "5:30 pm",
-          "7:50 pm"
-        ]
-      }
-    ],
-    "Onnopata": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "11:30 am",
-          "4:35 pm"
-        ]
-      }
-    ],
-    "Resident Evil 2026": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "5:30 pm",
-          "7:40 pm"
-        ]
-      }
-    ],
-    "Spiderman brand new day": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "11:30 am",
-          "2:30 pm"
-        ]
-      }
-    ],
-    "Bonolota Express": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "6:50 pm"
-        ]
-      }
-    ],
-    "Abar Hotath Bristi": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "1:45 pm"
-        ]
-      }
-    ],
-    "2D & 3D Archive": [
+    "Browser": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -150,7 +70,7 @@
         "times": []
       }
     ],
-    "Company": [
+    "Cloudflare": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -160,7 +80,7 @@
         "times": []
       }
     ],
-    "We accept": [
+    "Host": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -170,7 +90,7 @@
         "times": []
       }
     ],
-    "Newsletter": [
+    "What happened?": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -180,7 +100,27 @@
         "times": []
       }
     ],
-    "\ud83c\udf9e Movies": [
+    "What can I do?": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": []
+      }
+    ],
+    "If you're a visitor of this website:": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": []
+      }
+    ],
+    "If you're the owner of this website:": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
