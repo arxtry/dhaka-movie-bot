@@ -2,14 +2,12 @@
   "known_movies": [
     "starcineplex.com",
     "Performing security verification",
-    "Connection timed out Error code 522",
-    "Browser",
-    "Cloudflare",
-    "Host",
-    "What happened?",
-    "What can I do?",
-    "If you're a visitor of this website:",
-    "If you're the owner of this website:",
+    "Movies",
+    "2D & 3D Archive",
+    "Company",
+    "We accept",
+    "Newsletter",
+    "\ud83c\udf9e Movies",
     "Feel the Roar of Cinema",
     "The Lion Cinemas Experience",
     "Dolby Atmos Sound",
@@ -50,7 +48,7 @@
         "times": []
       }
     ],
-    "Connection timed out Error code 522": [
+    "Movies": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -60,7 +58,7 @@
         "times": []
       }
     ],
-    "Browser": [
+    "2D & 3D Archive": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -70,7 +68,7 @@
         "times": []
       }
     ],
-    "Cloudflare": [
+    "Company": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -80,7 +78,7 @@
         "times": []
       }
     ],
-    "Host": [
+    "We accept": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -90,7 +88,7 @@
         "times": []
       }
     ],
-    "What happened?": [
+    "Newsletter": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
@@ -100,27 +98,7 @@
         "times": []
       }
     ],
-    "What can I do?": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": []
-      }
-    ],
-    "If you're a visitor of this website:": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": []
-      }
-    ],
-    "If you're the owner of this website:": [
+    "\ud83c\udf9e Movies": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
         "url": "https://blockbusterbd.com/Schedule",
