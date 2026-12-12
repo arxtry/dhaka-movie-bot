@@ -1,7 +1,9 @@
 {
   "known_movies": [
-    "starcineplex.com",
-    "Performing security verification",
+    "Sorry, you have been blocked",
+    "You are unable to access starcineplex.com",
+    "Why have I been blocked?",
+    "What can I do to resolve this?",
     "Movies",
     "Soy",
     "Onnopata",
@@ -33,7 +35,7 @@
   ],
   "last_update_id": 458352204,
   "catalog": {
-    "starcineplex.com": [
+    "Sorry, you have been blocked": [
       {
         "theatre": "Star Cineplex (All Dhaka Branches)",
         "url": "https://cineplexbd.com/showtime",
@@ -43,7 +45,27 @@
         "times": []
       }
     ],
-    "Performing security verification": [
+    "You are unable to access starcineplex.com": [
+      {
+        "theatre": "Star Cineplex (All Dhaka Branches)",
+        "url": "https://cineplexbd.com/showtime",
+        "low": 350,
+        "high": 1000,
+        "tip": "Cheapest: Weekday Matinee < 3 PM (\u09f3350). Best experience: Dolby Atmos at Bashundhara/SKS/Sony Square.",
+        "times": []
+      }
+    ],
+    "Why have I been blocked?": [
+      {
+        "theatre": "Star Cineplex (All Dhaka Branches)",
+        "url": "https://cineplexbd.com/showtime",
+        "low": 350,
+        "high": 1000,
+        "tip": "Cheapest: Weekday Matinee < 3 PM (\u09f3350). Best experience: Dolby Atmos at Bashundhara/SKS/Sony Square.",
+        "times": []
+      }
+    ],
+    "What can I do to resolve this?": [
       {
         "theatre": "Star Cineplex (All Dhaka Branches)",
         "url": "https://cineplexbd.com/showtime",
