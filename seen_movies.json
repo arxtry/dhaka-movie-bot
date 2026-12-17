@@ -5,13 +5,10 @@
     "Why have I been blocked?",
     "What can I do to resolve this?",
     "Movies",
+    "Avengers: Doomsday",
+    "Avengers Doomsday",
     "Dune: Part Three",
-    "Soy",
-    "Onnopata",
-    "Resident Evil 2026",
-    "Spiderman brand new day",
     "Bonolota Express",
-    "Abar Hotath Bristi",
     "2D & 3D Archive",
     "Company",
     "We accept",
@@ -86,6 +83,37 @@
         "times": []
       }
     ],
+    "Avengers: Doomsday": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "4:00 pm",
+          "5:35 pm",
+          "7:30 pm"
+        ]
+      }
+    ],
+    "Avengers Doomsday": [
+      {
+        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
+        "url": "https://blockbusterbd.com/Schedule",
+        "low": 400,
+        "high": 800,
+        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": [
+          "11:30 am",
+          "1:30 pm",
+          "2:35 pm",
+          "4:50 pm",
+          "5:40 pm",
+          "8:00 pm"
+        ]
+      }
+    ],
     "Dune: Part Three": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
@@ -94,61 +122,8 @@
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": [
-          "12:30 pm",
-          "3:00 pm",
-          "4:20 pm",
-          "6:50 pm"
-        ]
-      }
-    ],
-    "Soy": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "7:40 pm"
-        ]
-      }
-    ],
-    "Onnopata": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "11:30 am",
-          "4:35 pm"
-        ]
-      }
-    ],
-    "Resident Evil 2026": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "5:30 pm",
-          "7:40 pm"
-        ]
-      }
-    ],
-    "Spiderman brand new day": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "11:30 am",
-          "2:30 pm"
+          "2:30 pm",
+          "8:40 pm"
         ]
       }
     ],
@@ -160,19 +135,7 @@
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": [
-          "6:50 pm"
-        ]
-      }
-    ],
-    "Abar Hotath Bristi": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "1:45 pm"
+          "12:30 pm"
         ]
       }
     ],
