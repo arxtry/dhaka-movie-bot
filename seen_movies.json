@@ -106,11 +106,11 @@
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": [
           "11:30 am",
+          "12:00 pm",
           "1:30 pm",
           "2:35 pm",
-          "4:50 pm",
-          "5:40 pm",
-          "8:00 pm"
+          "3:20 pm",
+          "4:50 pm"
         ]
       }
     ],
