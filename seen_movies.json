@@ -84,75 +84,6 @@
         "times": []
       }
     ],
-    "Jumanji: Open World 26": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "11:30 am",
-          "2:05 pm",
-          "4:30 pm",
-          "7:45 pm"
-        ]
-      }
-    ],
-    "Avengers: Doomsday": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "3:30 pm"
-        ]
-      }
-    ],
-    "Avengers Doomsday": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "11:30 am",
-          "1:00 pm",
-          "2:45 pm",
-          "4:40 pm",
-          "6:00 pm",
-          "7:30 pm"
-        ]
-      }
-    ],
-    "Dune: Part Three": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "4:00 pm",
-          "6:40 pm"
-        ]
-      }
-    ],
-    "Bonolota Express": [
-      {
-        "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
-        "url": "https://blockbusterbd.com/Schedule",
-        "low": 400,
-        "high": 800,
-        "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
-        "times": [
-          "12:00 pm"
-        ]
-      }
-    ],
     "2D & 3D Archive": [
       {
         "theatre": "Blockbuster Cinemas (Jamuna Future Park)",
@@ -200,6 +131,106 @@
         "low": 400,
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
+        "times": []
+      }
+    ],
+    "Feel the Roar of Cinema": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "The Lion Cinemas Experience": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Dolby Atmos Sound": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Luxury Seating": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Ultra HD Screens": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Premium Snacks": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Action Blockbuster": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Ready for the Ultimate Movie Experience?": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "Contact Us": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
+        "times": []
+      }
+    ],
+    "We Accept Payment Methods": [
+      {
+        "theatre": "Lion Cinemas (Keraniganj)",
+        "url": "https://lioncinemas.com/",
+        "low": 300,
+        "high": 600,
+        "tip": "Lowest multiplex ticket price in Greater Dhaka (\u09f3300) on weekday afternoons.",
         "times": []
       }
     ],
