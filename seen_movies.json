@@ -93,8 +93,8 @@
         "times": [
           "11:30 am",
           "2:05 pm",
-          "4:30 pm",
-          "7:45 pm"
+          "4:40 pm",
+          "7:15 pm"
         ]
       }
     ],
@@ -118,12 +118,10 @@
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": [
-          "11:30 am",
-          "1:00 pm",
           "2:45 pm",
-          "4:40 pm",
+          "4:30 pm",
           "6:00 pm",
-          "7:30 pm"
+          "7:35 pm"
         ]
       }
     ],
@@ -135,8 +133,8 @@
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": [
-          "4:00 pm",
-          "6:40 pm"
+          "12:00 pm",
+          "4:00 pm"
         ]
       }
     ],
@@ -148,7 +146,7 @@
         "high": 800,
         "tip": "Best value: 12:00 PM\u20133:00 PM Sun\u2013Wed in IRIS/UTSHOB halls (\u09f3400) before Kuril rush hour.",
         "times": [
-          "12:00 pm"
+          "6:40 pm"
         ]
       },
       {
